@@ -8,6 +8,7 @@
 **Repositório oficial de pacotes:** `https://github.com/EternalFoundation/HydrogenOS-Progams-Repository`
 
 O **HydrogenOS** é um sistema operacional `x86_64` escrito do zero em Assembly, C e C++17 freestanding — sem Linux, sem `libc` e sem código GPL linkado no kernel. Ele combina um kernel próprio (**ZeroKernel**), gerenciador de pacotes binários **`.Hypr` v1**, pilha de rede TCP/IP sobre **Intel PRO/1000 MT Desktop**, navegador leve **HyWeb 0.1** e interface gráfica **HydrogenOS Shell 0.2.0**.
+<img width="907" height="646" alt="image" src="https://github.com/user-attachments/assets/f312d017-f4ee-44f0-89ac-3afc3cabc63f" />
 
 ---
 
