@@ -1,0 +1,4 @@
+SPDX-License-Identifier: GPL-3.0-or-later
+
+All GRUB 2 configurations and themes in boot/grub/ follow GPL-3.0-or-later.
+See ../../LICENSES/GPL-3.0-or-later.txt and ../../docs/LICENSING.md.

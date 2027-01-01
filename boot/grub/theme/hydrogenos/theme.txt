@@ -1,0 +1,46 @@
+# HyprSystem_Boot — HydrogenOS 4.5 GRUB 2 Theme
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+title-text: ""
+desktop-color: "#0b0f17"
+
++ label {
+    top = 18%
+    left = 0
+    width = 100%
+    align = "center"
+    text = "HydrogenOS 4.5"
+    color = "#e6eef8"
+}
+
++ label {
+    top = 24%
+    left = 0
+    width = 100%
+    align = "center"
+    text = "ZeroKernel 0.1  •  HyprSystem_Boot"
+    color = "#8fa3bf"
+}
+
++ boot_menu {
+    left = 25%
+    top = 36%
+    width = 50%
+    height = 36%
+    item_color = "#b8c7db"
+    selected_item_color = "#ffffff"
+    item_height = 40
+    item_padding = 12
+    item_spacing = 8
+    scrollbar = false
+}
+
++ label {
+    id = "__timeout__"
+    left = 0
+    top = 84%
+    width = 100%
+    align = "center"
+    text = "Inicializando automaticamente em %d s"
+    color = "#7c8ea8"
+}

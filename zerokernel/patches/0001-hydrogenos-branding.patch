@@ -1,0 +1,25 @@
+From: Eternal Foundation <dev@hydrogenos.example>
+Subject: [PATCH] HydrogenOS 4.5: set ZeroKernel 0.1 EXTRAVERSION branding
+
+SPDX-License-Identifier: GPL-2.0-only
+
+Identifies the modified Linux 7.3.11 tree as ZeroKernel 0.1 for HydrogenOS 4.5
+without altering memory management, scheduler, IRQ, or driver subsystems.
+---
+ Makefile | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/Makefile b/Makefile
+index 000000000000..111111111111 100644
+--- a/Makefile
++++ b/Makefile
+@@ -1,6 +1,6 @@
+ # SPDX-License-Identifier: GPL-2.0
+ VERSION = 7
+ PATCHLEVEL = 3
+ SUBLEVEL = 11
+-EXTRAVERSION =
++EXTRAVERSION = -zerokernel-0.1
+ NAME = HydrogenOS 4.5
+--
+2.47.0

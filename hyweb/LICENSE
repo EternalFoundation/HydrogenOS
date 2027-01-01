@@ -1,0 +1,5 @@
+SPDX-License-Identifier: MIT AND BSD-3-Clause
+
+Original HyWeb shell/integration harness files in this directory are MIT-licensed.
+The upstream Chromium / CEF rendering engine linked at build time is BSD-3-Clause.
+See ../LICENSES/MIT.txt, ../LICENSES/BSD-3-Clause.txt, and ../THIRD_PARTY_NOTICES.md.

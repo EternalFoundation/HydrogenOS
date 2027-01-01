@@ -1,0 +1,5 @@
+SPDX-License-Identifier: BSD-3-Clause
+
+Applies to: Chromium / CEF (Chromium Embedded Framework) engine integrated by hyweb/.
+Official text: https://opensource.org/license/bsd-3-clause
+Note: HyWeb's own integration shell code in hyweb/ is licensed under MIT (see ../LICENSE).

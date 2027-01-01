@@ -1,0 +1,5 @@
+SPDX-License-Identifier: GPL-3.0-or-later
+
+Applies to: boot/grub/ (HyprSystem_Boot — GRUB 2 config, theme, and bootloader changes).
+Official text: https://www.gnu.org/licenses/gpl-3.0.txt
+Boundary: Do not copy or merge GPL-3.0-or-later code into zerokernel/ (GPL-2.0-only).

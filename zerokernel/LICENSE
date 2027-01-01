@@ -1,0 +1,5 @@
+SPDX-License-Identifier: GPL-2.0-only
+
+All kernel configuration fragments and patches in zerokernel/ target Linux 7.3.11
+and are licensed strictly under GPL-2.0-only.
+See ../LICENSES/GPL-2.0-only.txt and ../docs/LICENSING.md.
