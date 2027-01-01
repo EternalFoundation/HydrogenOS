@@ -1,0 +1,57 @@
+name: Build HydrogenOS 4.5 ISO
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+
+permissions:
+  contents: read
+
+jobs:
+  build-iso:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Show disk space (before cleanup)
+        run: df -h
+
+      - name: Free disk space if runner has less than 35 GB free
+        run: |
+          FREE_GB=$(df -BG / | awk 'NR==2 {gsub("G",""); print $4}')
+          echo "Available disk space: ${FREE_GB} GB"
+          if [ "${FREE_GB}" -lt 35 ]; then
+            echo "Cleaning unused preinstalled SDKs to maximize free space..."
+            sudo rm -rf /usr/share/dotnet || true
+            sudo rm -rf /usr/local/lib/android || true
+            sudo rm -rf /opt/ghc || true
+            sudo rm -rf /opt/hostedtoolcache/CodeQL || true
+            sudo docker image prune --all --force || true
+            df -h
+          fi
+
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            build-essential bc bison flex libssl-dev libelf-dev dwarves \
+            cmake pkg-config libdrm-dev libgbm-dev libegl1-mesa-dev \
+            grub-pc-bin grub-efi-amd64-bin xorriso mtools cpio gzip curl xz-utils
+
+      - name: Build HydrogenOS 4.5 ISO
+        run: |
+          chmod +x scripts/build_hydrogenos_4_5.sh
+          ./scripts/build_hydrogenos_4_5.sh
+
+      - name: Upload ISO artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: HydrogenOS-4.5-x86_64-iso
+          path: |
+            dist/HydrogenOS-4.5-x86_64.iso
+            dist/HydrogenOS-4.5-x86_64.iso.sha256
+          if-no-files-found: error
+          retention-days: 14
